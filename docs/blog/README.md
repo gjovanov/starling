@@ -48,7 +48,7 @@ cd docs/blog/_shared/scripts
 bun install
 bunx playwright install chromium
 
-# Then start the right server (CLAUDE.md has the commands), and:
+# Then start the right server (the `CLAUDE.md` of its app under `apps/` has the commands), and:
 ./record-video.sh --post voxtral-asr-vllm
 # or all four interactively:
 ./record-all-demos.sh
