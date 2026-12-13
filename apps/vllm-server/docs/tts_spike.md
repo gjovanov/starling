@@ -75,7 +75,7 @@ for TTS — enough for both to be resident simultaneously.
 
 The ASR KV cache shrinkage from ~13 GB → ~4 GB is acceptable: starling's
 realtime sessions are single-user and rotate context every 200 commits anyway
-(documented in CLAUDE.md). Verified after Phase 0 boot test passes.
+(documented in `apps/vllm-server/CLAUDE.md`). Verified after Phase 0 boot test passes.
 
 ## Voice catalog (canonical, from `params.json`)
 

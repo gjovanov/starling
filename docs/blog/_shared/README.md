@@ -32,7 +32,7 @@ _shared/
    bunx playwright install chromium
    ```
 
-2. **Start the matching server** in another terminal — see `CLAUDE.md` for the
+2. **Start the matching server** in another terminal — see the `CLAUDE.md` of its app under `apps/` for the
    exact commands. Quick reference:
 
    | Post slug              | Server         | Required init    | Port |

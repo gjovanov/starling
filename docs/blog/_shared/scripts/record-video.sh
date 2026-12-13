@@ -87,7 +87,7 @@ echo
 # 1. Health-check the target server.
 if ! curl -sf --max-time 3 "$BASE_URL_FINAL/api/config" >/dev/null 2>&1; then
   echo "ERROR: no response from $BASE_URL_FINAL/api/config" >&2
-  echo "       Start the server first — see CLAUDE.md for the right commands." >&2
+  echo "       Start the server first — see apps/<app>/CLAUDE.md for the right commands." >&2
   exit 3
 fi
 echo "[1/6] Server is up at $BASE_URL_FINAL"
